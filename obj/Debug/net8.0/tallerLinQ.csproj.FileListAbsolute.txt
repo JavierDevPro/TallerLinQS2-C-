@@ -1,0 +1,14 @@
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/bin/Debug/net8.0/tallerLinQ
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/bin/Debug/net8.0/tallerLinQ.deps.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/bin/Debug/net8.0/tallerLinQ.runtimeconfig.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/bin/Debug/net8.0/tallerLinQ.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/bin/Debug/net8.0/tallerLinQ.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.AssemblyInfoInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.AssemblyInfo.cs
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.csproj.CoreCompileInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/refint/tallerLinQ.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/tallerLinQ.genruntimeconfig.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D2/tallerLinQ/tallerLinQ/obj/Debug/net8.0/ref/tallerLinQ.dll
